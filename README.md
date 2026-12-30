@@ -4,7 +4,7 @@
 
 > **Course:** EE303 — Electromagnetic Fields (Fall 2026–2027)  
 > **Institution:** Ankara Yıldırım Beyazıt University (AYBÜ), Department of Electrical and Electronics Engineering  
-> **Team (Group 1):** Mustafa Şahin (`23050211031`) · Eren Bıyık (`23050211072`)
+> **Team:** Mustafa Şahin  · Eren Bıyık 
 
 ---
 
