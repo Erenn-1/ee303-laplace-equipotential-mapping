@@ -1,4 +1,4 @@
-# EE303 Project 6 — Laplace Equation and Equipotential Field Mapping
+# EE303 Project — Laplace Equation and Equipotential Field Mapping
 
 **Concentric Square Electrodes on Conductive Paper: Exact Theory, Numerical Simulation, Experimental Measurements, and Contact-Resistance Diagnostics**
 
