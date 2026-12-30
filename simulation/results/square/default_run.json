@@ -1,0 +1,31 @@
+{
+  "data_type": "simulation_and_exact_solution_only_no_experimental_data",
+  "geometry": {
+    "inner_side_m": 0.04,
+    "outer_inner_side_m": 0.18,
+    "V_inner_V": 5.0,
+    "V_outer_V": 0.0
+  },
+  "solver": {
+    "method": "second-order FD, Cartesian grid, red-black SOR",
+    "h_m": 0.0005,
+    "tol": 1e-11,
+    "iterations": 1340,
+    "residual": 8.37889757576704e-12,
+    "converged": true
+  },
+  "exact": {
+    "elliptic_parameter_m": 0.9456973075778101,
+    "R_over_Rs": 0.22512466479991963
+  },
+  "at_36_points": {
+    "max_abs_dphi": 0.0002795161991386297,
+    "rmse_dphi": 0.00015354462896664264
+  },
+  "R_over_Rs_numeric": 0.22501803163237108,
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  }
+}
