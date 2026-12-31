@@ -1,0 +1,71 @@
+1. Laplace Equation and Equipotential Field Mapping
+
+About 15 s. Group 1: Mustafa Şahin (theory, simulation, data-processing code, report Sections 4–5) and Eren Bıyık (setup, measurements, raw data, report Sections 1–3). We ran the trials together and present together.
+
+------------------------------------------------------------
+
+2. We built the electrodes twice and mapped 36 points each time
+
+About 45 s. Explain why we switched from circles to squares: copper tape tore and creased on a 2 cm disc, while straight tape follows the printed centimetre grid.
+
+The 24 side points are offset by 0.5 cm, so the probe touches plain black paper between four printed crosses and the four sides stay symmetric under a 90 degree turn.
+
+2 × 100 Ω = 200 Ω of series protection. Va′ = 5.075 V was read directly on the copper, so the series resistors cancel out of φ.
+
+Trial 1: paper outside the frame read 0.8 V. Trial 2: corners folded copper to copper, 0 V all around the frame.
+
+------------------------------------------------------------
+
+3. We missed the target: the voltage is lost at the copper
+
+About 40 s. 0 of 36 points lie within ±2uc in trial 2. RMSE 1.27 V, that is 25 %.
+
+Key clue: 5 mm from the 5.075 V inner square the paper reads only 1.60 to 2.12 V instead of 4.53 V. The voltage drops right at the copper edges.
+
+------------------------------------------------------------
+
+4. The adhesive under the tape acts as a hidden resistor
+
+About 40 s. The adhesive under the copper tape acts as a contact resistance. Split in trial 2: about 60 % (3.1 V) in the inner contact, 20 % (1.0 V) in the paper, 20 % (1.0 V) in the frame contact.
+
+Check with other data: for trial 1 the model gives 0.76 V across the frame contact, and we had read about 0.8 V on the paper outside the frame.
+
+------------------------------------------------------------
+
+5. Ohm’s law at the copper edge gives the adhesive resistance
+
+About 40 s. Start from Ohm’s law at the copper edge: the voltage jump equals contact resistance times current.
+
+In the paper the current is E divided by Rs. So the jump equals Lc times E. Lc tells how many centimetres of extra paper the adhesive is worth.
+
+The computer picks the Lc values that fit our 36 readings best. The same current passes all three parts, so R = ΔV / I. The adhesive has about 4 times the resistance of the paper.
+
+The values in ohms need the current, which we read across a 100 Ω resistor.
+
+------------------------------------------------------------
+
+6. With contact resistance the error falls from 25 % to 1.1 %
+
+About 50 s. The exact conformal map (Riblet 1996, m = 0.9457, R = 0.2251 Rs) and the five-point solver (h = 0.5 mm) agree to 0.0003.
+
+Adding the edge condition φ = φ metal + Lc ∂φ/∂n, with 8 fitted Lc, lowers the RMSE from 25 % to 1.1 % (0.055 V).
+
+Leave-one-out test: 0.075 V, 1.5 %. So the agreement is not only the result of having eight parameters.
+
+Inside the paper the decrease follows a logarithm (R² = 0.992) more closely than a straight line (0.942).
+
+------------------------------------------------------------
+
+7. The whole project cost 1350 TL
+
+About 10 s. Total 1350 TL. The conductive paper is the largest item. The laboratory instruments are not included.
+
+------------------------------------------------------------
+
+8. The paper is consistent with Laplace. Our contacts were the problem.
+
+About 30 s. Laplace holds in the paper; the contacts were the bottleneck.
+
+Specification for the next build: Lc ≤ 1 mm. Check it with a multimeter: φ at least 0.96 at 1 mm from the square and at most 0.02 at 1 mm inside the frame. Use conductive ink for the edges.
+
+The QR code opens our GitHub repository with the code and the interactive demos.

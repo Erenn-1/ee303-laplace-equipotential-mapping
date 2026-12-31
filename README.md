@@ -4,17 +4,19 @@
 
 > **Course:** EE303 — Electromagnetic Fields (Fall 2026–2027)  
 > **Institution:** Ankara Yıldırım Beyazıt University (AYBÜ), Department of Electrical and Electronics Engineering  
-> **Team:** Mustafa Şahin  · Eren Bıyık 
+> **Team:** Mustafa Şahin  · Eren Bıyık  
+> Code and report draft prepared with AI assistance (Claude), reviewed by the team.
 
 ---
 
 ## Quick Links
 
 - **Live Interactive Demos (GitHub Pages):** [Launch Demo Portal](https://erenn-1.github.io/ee303-laplace-equipotential-mapping/)
-  - [Contact-Resistance Live Simulator (`Why Our Field Map Missed`)](https://erenn-1.github.io/ee303-laplace-equipotential-mapping/contact_resistance_simulator.html) — real-time in-browser Laplace solver with contact-resistance slider (`perfect` → `our tape`) and ohmmeter/strip-test calculator.
-  - [Interactive Virtual Lab Bench (`TR / EN`)](https://erenn-1.github.io/ee303-laplace-equipotential-mapping/interactive_lab_bench.html) — interactive lab bench with multimeter, power supply, field lines, and fault exploration.
+  - [Contact-Resistance Live Simulator (`TR / EN`)](https://erenn-1.github.io/ee303-laplace-equipotential-mapping/contact_resistance_simulator.html) — real-time in-browser Laplace solver with contact-resistance slider (`perfect` → `our tape`) and ohmmeter/strip-test calculator.
+  - [Interactive Virtual Lab Bench (`TR / EN`)](https://erenn-1.github.io/ee303-laplace-equipotential-mapping/interactive_lab_bench.html) — interactive lab bench with multimeter, power supply, field lines, linearity check, a step-by-step resistance lesson, and fault exploration.
 - **Final Report (4 pages):** [`report/EE303_Project6_Final_Report.pdf`](report/EE303_Project6_Final_Report.pdf)
-- **Final Presentation (6 slides):** [`report/EE303_Project6_Final_Presentation.pptx`](report/EE303_Project6_Final_Presentation.pptx)
+- **Final Presentation (8 slides):** [eport/EE303_Project6_Final_Presentation.pdf](report/EE303_Project6_Final_Presentation.pdf) · [Backup Slides (6 slides)](report/EE303_Project6_Backup_Slides.pdf) · [Speaker Notes](report/EE303_Project6_Speaker_Notes.txt)
+- **Error & Loss Analysis:** [experiment/error_calculations.xlsx](experiment/error_calculations.xlsx) · [Trial 2 Loss & Error PDF](experiment/trial2_loss_and_error_analysis.pdf) · [All 72 Measured Values PDF](experiment/measured_values_summary.pdf)
 
 ---
 
@@ -61,7 +63,7 @@ ee303-laplace-equipotential-mapping/
 ├── README.md
 ├── report/
 │   ├── EE303_Project6_Final_Report.pdf            # 4-page final technical report
-│   └── EE303_Project6_Final_Presentation.pptx     # 6-slide final demo presentation
+│   └── EE303_Project6_Final_Presentation.pptx     # 8-slide final demo presentation
 ├── docs/                                          # GitHub Pages interactive demos
 │   ├── index.html                                 # Demo portal landing page
 │   ├── contact_resistance_simulator.html          # Live Laplace & contact-resistance simulator
